@@ -118,10 +118,6 @@ a {
   pointer-events: auto;
 }
 
-.section-nav {
-  display: none;
-}
-
 .section-nav::-webkit-scrollbar {
   display: none;
 }
@@ -2814,49 +2810,7 @@ figure img {
   }
 
   .audit-base-demo-reverse .audit-base-tabs,
-.audit-base-demo-reverse .audit-base-preview {
+  .audit-base-demo-reverse .audit-base-preview {
     order: initial;
   }
-}
-
-/* Embedded in the main portfolio UX page: keep the original content size, move section navigation to the left. */
-:root {
-  --header-height: 0px;
-}
-
-.site-header {
-  display: none !important;
-}
-
-.section-nav {
-  position: fixed;
-  left: 22px;
-  top: 108px;
-  right: auto;
-  z-index: 30;
-  display: flex !important;
-  flex-direction: column;
-  align-items: stretch;
-  justify-content: flex-start;
-  gap: 8px;
-  width: 120px;
-  max-width: none;
-  padding: 12px 10px;
-  transform: none;
-  border: 1px solid rgba(33, 199, 183, 0.18);
-  border-radius: 16px;
-  overflow: visible;
-  background: rgba(255, 255, 255, 0.88);
-  box-shadow: 0 16px 44px rgba(7, 83, 76, 0.1);
-  backdrop-filter: blur(18px);
-  pointer-events: auto;
-}
-
-.nav-link {
-  width: 100%;
-  padding: 11px 10px;
-  border-radius: 10px;
-  font-size: 14px;
-  line-height: 1;
-  text-align: left;
 }
