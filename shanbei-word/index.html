@@ -1,0 +1,288 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>扇贝单词APP 签到积分及奖励机制优化设计</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <span class="brand-mark">S</span>
+        <span>
+          <strong>扇贝单词APP</strong>
+          <small>签到积分及奖励机制优化设计</small>
+        </span>
+      </a>
+      <nav class="section-nav" aria-label="作品集章节导航">
+        <a href="#background" class="nav-link active">背景调研</a>
+        <a href="#audit" class="nav-link">产品自查</a>
+        <a href="#research" class="nav-link">用户调研</a>
+        <a href="#competitor" class="nav-link">竞品分析</a>
+        <a href="#execution" class="nav-link">设计执行</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero hero-image" aria-label="项目封面">
+        <img src="./assets/首页封面.png" alt="扇贝单词APP 签到积分及奖励机制优化设计封面" />
+      </section>
+
+      <section id="background" class="portfolio-section" data-section="background">
+        <div class="section-heading">
+          <p class="section-kicker">01 Background</p>
+          <h2>背景调研</h2>
+          <p>从市场竞争、业务目标与设计步骤出发，明确积分签到机制需要承接的增长与体验目标。</p>
+        </div>
+        <div class="image-stack">
+          <section class="why-board" aria-label="为什么改版：市场背景、业务目标与预期效果">
+            <img class="why-board-image" src="./assets/背景调研1.png" alt="为什么改版：市场背景、业务目标与预期效果" />
+          </section>
+          <section class="process-board" aria-label="设计步骤：从背景调研到设计产出与场景拓展">
+            <div class="process-title">
+              <h3>设计步骤</h3>
+              <p>从问题出发，以用户为中心，探索科洛迪的设计解决方案</p>
+            </div>
+            <div class="process-canvas">
+              <div class="process-top-pill process-top-1">01 背景调研</div>
+              <i class="process-top-arrow process-top-arrow-1" aria-hidden="true"></i>
+              <div class="process-top-pill process-top-2">02 方案探索</div>
+              <i class="process-top-arrow process-top-arrow-2" aria-hidden="true"></i>
+              <div class="process-top-pill process-top-3">03 设计产出</div>
+
+              <div class="process-node process-market-node">
+                <img src="./assets/process-icon-market.png" alt="市场背景" />
+                <span>市场背景</span>
+              </div>
+              <div class="process-plus">+</div>
+              <div class="process-node process-goal-node">
+                <img src="./assets/process-icon-goal.png" alt="业务目标" />
+                <span>业务目标</span>
+              </div>
+              <i class="process-mid-arrow process-arrow-1" aria-hidden="true"></i>
+              <div class="process-node process-status-node">
+                <img src="./assets/icon-status.png" alt="现状梳理" />
+                <span>现状梳理</span>
+              </div>
+              <i class="process-mid-arrow process-arrow-2" aria-hidden="true"></i>
+              <div class="process-node process-competitor-node">
+                <img src="./assets/process-icon-competitor.png" alt="竞品分析" />
+                <span>竞品分析</span>
+              </div>
+              <i class="process-mid-arrow process-arrow-3" aria-hidden="true"></i>
+              <div class="process-node process-user-node">
+                <img src="./assets/process-icon-user.png" alt="用户研究" />
+                <span>用户研究</span>
+              </div>
+              <i class="process-mid-arrow process-arrow-4" aria-hidden="true"></i>
+              <div class="process-node process-output-node">
+                <img src="./assets/process-icon-output.png" alt="设计产出" />
+                <span>设计产出</span>
+              </div>
+
+              <i class="process-branch process-branch-main" aria-hidden="true"></i>
+              <i class="process-branch-dot branch-dot-1" aria-hidden="true"></i>
+              <i class="process-branch-dot branch-dot-2" aria-hidden="true"></i>
+              <i class="process-branch-dot branch-dot-3" aria-hidden="true"></i>
+              <i class="process-branch-dot branch-dot-4" aria-hidden="true"></i>
+              <i class="process-branch-link branch-link-1" aria-hidden="true"></i>
+              <i class="process-branch-link branch-link-2" aria-hidden="true"></i>
+              <i class="process-branch-link branch-link-3" aria-hidden="true"></i>
+              <i class="process-branch-link branch-link-4" aria-hidden="true"></i>
+              <div class="process-output-pill output-pill-1">签到入口</div>
+              <div class="process-output-pill output-pill-2">积分获取</div>
+              <div class="process-output-pill output-pill-3">积分兑换</div>
+              <div class="process-output-pill output-pill-4">徽章设计</div>
+
+              <i class="process-loop-left" aria-hidden="true"></i>
+              <i class="process-loop-bottom" aria-hidden="true"></i>
+              <i class="process-loop-right" aria-hidden="true"></i>
+              <i class="process-loop-head" aria-hidden="true"></i>
+              <div class="process-loop-pill">
+                <img src="./assets/process-icon-user.png" alt="" aria-hidden="true" />
+                <span>以用户为中心，持续验证与优化</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section id="audit" class="portfolio-section" data-section="audit">
+        <div class="section-heading">
+          <p class="section-kicker">02 Product Audit</p>
+          <h2>产品自查</h2>
+          <p>拆解签到入口、积分获取、积分抽奖与积分兑换流程，定位入口隐藏、反馈弱、权益不明等关键问题。</p>
+        </div>
+        <div class="audit-base-demo" data-audit-demo>
+          <div class="audit-base-tabs" role="tablist" aria-label="产品自查问题切换">
+            <button class="audit-base-tab active" type="button" role="tab" aria-selected="true" data-audit-tab="0">
+              <span class="audit-tab-icon">01</span>
+              <span class="audit-tab-copy">
+                <strong>信息传达不突出</strong>
+                <em>关键入口藏在信息层级中，用户难以快速识别签到与积分反馈。</em>
+              </span>
+            </button>
+            <button class="audit-base-tab" type="button" role="tab" aria-selected="false" data-audit-tab="1">
+              <span class="audit-tab-icon">02</span>
+              <span class="audit-tab-copy">
+                <strong>视觉层级吸引力低</strong>
+                <em>奖励价值和成长进度没有形成强提示，缺少持续签到动机。</em>
+              </span>
+            </button>
+            <button class="audit-base-tab" type="button" role="tab" aria-selected="false" data-audit-tab="2">
+              <span class="audit-tab-icon">03</span>
+              <span class="audit-tab-copy">
+                <strong>视觉交互表达力低</strong>
+                <em>反馈主要依赖颜色变化，缺少动效、音效或弹窗等多感官回应。</em>
+              </span>
+            </button>
+          </div>
+          <div class="audit-base-preview" aria-live="polite">
+            <img class="audit-base-image active" src="./assets/audit-group-347.png" alt="信息传达不突出分析图" data-audit-panel="0" />
+            <img class="audit-base-image" src="./assets/audit-group-348.png" alt="视觉层级吸引力低分析图" data-audit-panel="1" />
+            <img class="audit-base-image" src="./assets/audit-group-349.png" alt="视觉交互表达力低分析图" data-audit-panel="2" />
+          </div>
+        </div>
+        <div class="audit-base-demo audit-base-demo-reverse" data-audit-demo>
+          <div class="audit-base-preview" aria-live="polite">
+            <img class="audit-base-image active" src="./assets/audit-group-350.png" alt="任务体系混乱分析图" data-audit-panel="0" />
+            <img class="audit-base-image" src="./assets/audit-group-351.png" alt="交互入口不清晰分析图" data-audit-panel="1" />
+            <img class="audit-base-image" src="./assets/audit-group-352.png" alt="视觉表达不规范分析图" data-audit-panel="2" />
+          </div>
+          <div class="audit-base-tabs" role="tablist" aria-label="积分获取问题切换">
+            <button class="audit-base-tab active" type="button" role="tab" aria-selected="true" data-audit-tab="0">
+              <span class="audit-tab-icon">01</span>
+              <span class="audit-tab-copy">
+                <strong>任务体系混乱</strong>
+                <em>任务混排缺少分类与优先级，用户难以快速理解任务逻辑。</em>
+              </span>
+            </button>
+            <button class="audit-base-tab" type="button" role="tab" aria-selected="false" data-audit-tab="1">
+              <span class="audit-tab-icon">02</span>
+              <span class="audit-tab-copy">
+                <strong>交互入口不清晰</strong>
+                <em>按钮尺寸和点击区域偏小，关键操作入口识别成本较高。</em>
+              </span>
+            </button>
+            <button class="audit-base-tab" type="button" role="tab" aria-selected="false" data-audit-tab="2">
+              <span class="audit-tab-icon">03</span>
+              <span class="audit-tab-copy">
+                <strong>视觉表达不规范</strong>
+                <em>图标、字体和间距缺少统一规范，整体界面专业感不足。</em>
+              </span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="research" class="portfolio-section dark-section" data-section="research">
+        <div class="section-heading">
+          <p class="section-kicker">03 User Research</p>
+          <h2>用户调研</h2>
+          <p>结合用户画像和反馈分析，验证入口、操作、反馈、权益与长期激励中的真实体验断点。</p>
+        </div>
+        <div class="image-stack">
+          <figure><img src="./assets/用户研究1.png" alt="用户画像：新手用户、普通用户、忠实用户" /></figure>
+          <figure><img src="./assets/用户研究2.png" alt="用户反馈分析与自查结论验证" /></figure>
+        </div>
+      </section>
+
+      <section id="competitor" class="portfolio-section" data-section="competitor">
+        <div class="section-heading">
+          <p class="section-kicker">04 Competitor Analysis</p>
+          <h2>竞品分析</h2>
+          <p>围绕签到、反馈、留存、权益体验，拆解竞品机制策略与可借鉴点。</p>
+        </div>
+        <div class="image-stack">
+          <figure><img src="./assets/竞品分析1.png" alt="竞品分析：直接竞品与间接竞品策略" /></figure>
+          <figure><img src="./assets/竞品分析2.png" alt="竞品分析：矩阵对比" /></figure>
+          <figure><img src="./assets/竞品分析3.png" alt="亮点拆解汇总" /></figure>
+        </div>
+      </section>
+
+      <section id="execution" class="portfolio-section" data-section="execution">
+        <div class="section-heading">
+          <p class="section-kicker">05 Design Execution</p>
+          <h2>设计执行</h2>
+          <p>形成设计策略、流程拆分、目标设定和视觉方案，并落地签到、任务、商城、权益挂钩和IP视觉系统。</p>
+        </div>
+        <div class="image-stack">
+          <figure><img src="./assets/扇贝单词作品集_06.png" alt="设计策略：功能、视觉、心理、体验四个维度" /></figure>
+          <figure><img src="./assets/扇贝单词作品集_11.png" alt="签到整体优化按流程拆分" /></figure>
+          <figure><img src="./assets/设计执行1.png" alt="设计目标：吸引力、积分价值感、付费功能探索" /></figure>
+
+          <div class="execution-slices" aria-label="目标1：提升吸引力与仪式感">
+            <figure><img src="./assets/execution-01-goal.png" alt="目标1：提升吸引力与仪式感" /></figure>
+            <figure class="framework-interactive">
+              <img src="./assets/execution-02-base.png" alt="框架优化" />
+              <img class="framework-improved" src="./assets/execution-02-improved-ui.png" alt="改良界面" />
+            </figure>
+            <figure class="daily-interactive">
+              <img src="./assets/execution-03-base-frame-680-1.png" alt="每日签到模块优化" />
+              <img class="daily-arrow" src="./assets/execution-03-arrow-frame-679.png" alt="引导箭头" />
+              <img class="daily-board" src="./assets/execution-03-board-13.png" alt="七日打卡得奖励" />
+            </figure>
+            <figure class="popup-interactive">
+              <img src="./assets/execution-04-base.png" alt="弹窗设计" />
+              <img class="popup-frame" src="./assets/execution-04-frame-680-3.png" alt="签到成功弹窗" />
+            </figure>
+            <figure class="progress-interactive">
+              <img src="./assets/execution-05-base.png" alt="进度可视化" />
+              <img class="progress-frame" src="./assets/execution-05-frame-681.png" alt="签到日历浮层" />
+            </figure>
+            <figure><img src="./assets/execution-06-entry.png" alt="抽奖入口" /></figure>
+            <figure class="reward-interactive">
+              <img src="./assets/execution-07-base.png" alt="抽奖奖励" />
+              <img class="reward-hand" src="./assets/execution-07-hand-15.png" alt="点击扭一扭按钮" />
+            </figure>
+            <figure><img src="./assets/execution-08-page.png" alt="抽奖页面设计" /></figure>
+          </div>
+
+          <div class="execution-detail-slices" aria-label="目标2：清晰任务路径与积分价值感">
+            <figure><img src="./assets/execution-21.png" alt="目标2：清晰任务路径与积分价值感" /></figure>
+            <figure><img src="./assets/execution-22.png" alt="任务体系优化" /></figure>
+            <figure class="mall-interactive">
+              <img src="./assets/execution-23-base-023.png" alt="积分商城优化" />
+              <img class="mall-tags" src="./assets/execution-23-tags-frame-685.png" alt="会员福利、限时兑换、学习权益、积分抽奖和热门推荐标签" />
+            </figure>
+            <figure class="exchange-interactive">
+              <img src="./assets/execution-24-base-024.png" alt="兑换卡片优化" />
+              <img class="exchange-cards" src="./assets/execution-24-cards-frame-684.png" alt="积分兑换卡片列表" />
+            </figure>
+            <figure class="limited-exchange-interactive">
+              <img src="./assets/execution-25-base-025.png" alt="限时兑换卡片优化" />
+              <div class="live-countdown" data-duration="9912" aria-label="距本场结束倒计时">
+                <span class="countdown-icon" aria-hidden="true">◷</span>
+                <span class="countdown-label">距本场结束</span>
+                <span class="countdown-time">02:45:12</span>
+              </div>
+            </figure>
+          </div>
+
+          <div class="paid-feature-slices" aria-label="目标3：引导探索付费功能">
+            <img src="./assets/execution-31.png" alt="目标3：引导探索付费功能" />
+            <div class="paid-task-interactive">
+              <img src="./assets/execution-32-base-032.png" alt="任务引导" />
+              <img class="paid-task-cards" src="./assets/execution-32-task-frame-687.png" alt="成长任务引导卡片" />
+            </div>
+            <img src="./assets/execution-33.png" alt="会员专属任务" />
+            <div class="paid-vip-interactive">
+              <img src="./assets/execution-34-base-034.png" alt="权益挂钩" />
+              <img class="paid-vip-card" src="./assets/execution-34-vip-frame-688.png" alt="7天VIP体验卡" />
+            </div>
+            <img src="./assets/execution-35.png" alt="场景化入口" />
+          </div>
+          <figure><img src="./assets/设计执行5.png" alt="图标设计、IP优化设计和徽章设计" /></figure>
+        </div>
+      </section>
+    </main>
+
+    <button class="back-to-top" type="button" aria-label="返回顶部">↑</button>
+    <script src="./script.js"></script>
+  </body>
+</html>
+
+
+
+
