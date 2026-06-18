@@ -1,0 +1,976 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UX 项目 | UX·屈畅</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="ux-theme">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark"></span>
+        <span>UX·屈畅</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a class="active" href="ux.html">UX 项目</a>
+        <a href="visual.html">视觉项目</a>
+        <a href="notes.html">设计笔记</a>
+        <a href="notes.html#about">关于我</a>
+      </nav>
+      <a class="download" href="#"><span></span>下载 PDF 作品集</a>
+    </header>
+
+    <main class="page detail-page">
+      <aside class="side-index" aria-label="项目目录">
+        <a class="current" href="#project">项目</a>
+        <a href="#process">项目流程</a>
+        <a href="#background-research">背景调研</a>
+        <a href="#product-audit">产品自查</a>
+        <a href="#user-research">用户调研</a>
+        <a href="#">竞品分析</a>
+        <a href="#design-goals">设计目标</a>
+        <a href="#design-solution">设计方案</a>
+        <a class="sub" href="#design-target-1">目标1</a>
+        <a class="sub" href="#design-target-2">目标2</a>
+        <a class="sub" href="#design-target-3">目标3</a>
+        <a href="#ai-workflow">AI 工作流</a>
+        <a href="#">规范、组件</a>
+        <a href="#">总结复盘</a>
+      </aside>
+
+      <div class="project-detail-content">
+        <section class="project-hero-block" id="project">
+          <div class="detail-copy">
+            <h1>UX 项目</h1>
+            <div class="tags detail-tags">
+              <span>签到机制</span>
+              <span>积分体系</span>
+              <span>奖励反馈</span>
+              <span>体验优化</span>
+            </div>
+            <p>签到积分及奖励机制优化设计，围绕学习类产品中的签到入口、积分获取、抽奖奖励与兑换路径进行体验梳理。</p>
+            <p>通过背景调研、产品自查、用户调研和竞品分析，定位入口隐藏、反馈弱、权益不清晰等核心问题。</p>
+            <p>最终从功能流程、视觉层级、情绪反馈和成长激励四个方向形成优化方案，提升用户连续学习与主动探索的动力。</p>
+          </div>
+
+          <a class="cover project-cover-link" href="shanbei-word/index.html" aria-label="查看扇贝单词项目详情">
+            <img src="shanbei-word/assets/首页封面.png" alt="扇贝单词 APP 签到积分及奖励机制优化设计封面" />
+          </a>
+        </section>
+
+        <section class="process-section" id="process" aria-label="项目流程">
+          <div class="section-heading">
+            <h2>项目流程</h2>
+            <p>从问题出发，以用户为中心，探索设计解决方案</p>
+          </div>
+
+          <div class="process-stages" aria-label="项目阶段">
+            <span>01&nbsp; 背景调研</span>
+            <i></i>
+            <span>02&nbsp; 方案探索</span>
+            <i></i>
+            <span>03&nbsp; 设计产出</span>
+          </div>
+
+          <div class="process-map">
+            <div class="process-start-stack">
+              <article class="process-node">
+                <img src="shanbei-word/assets/process-icon-market.png" alt="" />
+                <strong>市场背景</strong>
+              </article>
+              <b>+</b>
+              <article class="process-node">
+                <img src="shanbei-word/assets/process-icon-goal.png" alt="" />
+                <strong>业务目标</strong>
+              </article>
+            </div>
+
+            <span class="process-arrow"></span>
+
+            <article class="process-node">
+              <img class="status-icon" src="shanbei-word/assets/process-icon-status.png" alt="" />
+              <strong>现状梳理</strong>
+            </article>
+
+            <span class="process-arrow"></span>
+
+            <article class="process-node">
+              <img src="shanbei-word/assets/process-icon-competitor.png" alt="" />
+              <strong>竞品分析</strong>
+            </article>
+
+            <span class="process-arrow"></span>
+
+            <article class="process-node">
+              <img src="shanbei-word/assets/process-icon-user.png" alt="" />
+              <strong>用户研究</strong>
+            </article>
+
+            <span class="process-arrow"></span>
+
+            <article class="process-node">
+              <img src="shanbei-word/assets/process-icon-output.png" alt="" />
+              <strong>设计产出</strong>
+            </article>
+
+            <div class="process-output-list" aria-label="设计产出内容">
+              <span>签到入口</span>
+              <span>积分获取</span>
+              <span>积分兑换</span>
+              <span>徽章设计</span>
+            </div>
+
+            <div class="process-loop">
+              <img src="shanbei-word/assets/process-icon-loop-user.png" alt="" />
+              <strong>以用户为中心，持续验证与优化</strong>
+            </div>
+          </div>
+
+
+
+        </section>
+
+        <section class="background-research-section" id="background-research" aria-label="背景调研">
+          <img src="shanbei-word/assets/research-background-frame.png" alt="背景调研：为什么改版" />
+        </section>
+
+        <section class="product-audit-section" id="product-audit" aria-label="产品自查">
+          <div class="section-heading product-audit-copy">
+            <h2>产品自查</h2>
+            <p>围绕签到入口、反馈机制与奖励吸引力进行拆解，定位影响用户持续签到的关键体验问题。</p>
+          </div>
+
+          <div class="audit-showcase" data-audit-showcase>
+            <div class="audit-text-side">
+              <h3 class="audit-group-title">签到入口</h3>
+              <div class="audit-tabs" role="tablist" aria-label="产品自查问题">
+              <button class="audit-tab is-active" type="button" role="tab" aria-selected="true" data-audit-target="entry">
+                <span>01</span>
+                <strong>入口识别性不足</strong>
+              </button>
+              <button class="audit-tab" type="button" role="tab" aria-selected="false" data-audit-target="feedback">
+                <span>02</span>
+                <strong>交互反馈缺失</strong>
+              </button>
+              <button class="audit-tab" type="button" role="tab" aria-selected="false" data-audit-target="motivation">
+                <span>03</span>
+                <strong>激励吸引力低</strong>
+              </button>
+              </div>
+            </div>
+
+            <div class="audit-visuals" aria-live="polite">
+              <img class="audit-visual is-active" data-audit-panel="entry" src="shanbei-word/assets/audit-entry.png" alt="入口识别性不足分析图" />
+              <img class="audit-visual" data-audit-panel="feedback" src="shanbei-word/assets/audit-feedback.png" alt="交互反馈缺失分析图" />
+              <img class="audit-visual" data-audit-panel="motivation" src="shanbei-word/assets/audit-motivation.png" alt="激励吸引力低分析图" />
+            </div>
+          </div>
+
+          <div class="audit-showcase audit-showcase-reverse" data-audit-showcase>
+            <div class="audit-visuals" aria-live="polite">
+              <img class="audit-visual is-active" data-audit-panel="task" src="shanbei-word/assets/audit-task-system.png" alt="任务体系混乱分析图" />
+              <img class="audit-visual" data-audit-panel="entry" src="shanbei-word/assets/audit-entry-clarity.png" alt="入口辨识度不足分析图" />
+              <img class="audit-visual" data-audit-panel="style" src="shanbei-word/assets/audit-visual-style.png" alt="视觉风格不统一分析图" />
+            </div>
+
+            <div class="audit-text-side">
+              <h3 class="audit-group-title">获取积分</h3>
+              <div class="audit-tabs" role="tablist" aria-label="积分获取自查问题">
+              <button class="audit-tab is-active" type="button" role="tab" aria-selected="true" data-audit-target="task">
+                <span>01</span>
+                <strong>任务体系混乱</strong>
+              </button>
+              <button class="audit-tab" type="button" role="tab" aria-selected="false" data-audit-target="entry">
+                <span>02</span>
+                <strong>入口辨识度不足</strong>
+              </button>
+              <button class="audit-tab" type="button" role="tab" aria-selected="false" data-audit-target="style">
+                <span>03</span>
+                <strong>视觉风格不统一</strong>
+              </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="audit-showcase" data-audit-showcase>
+            <div class="audit-text-side">
+              <h3 class="audit-group-title">积分抽奖</h3>
+              <div class="audit-tabs" role="tablist" aria-label="奖励机制自查问题">
+              <button class="audit-tab is-active" type="button" role="tab" aria-selected="true" data-audit-target="reward">
+                <span>01</span>
+                <strong>奖励机制复杂</strong>
+              </button>
+              <button class="audit-tab" type="button" role="tab" aria-selected="false" data-audit-target="prize">
+                <span>02</span>
+                <strong>奖品吸引力不足</strong>
+              </button>
+              </div>
+            </div>
+
+            <div class="audit-visuals" aria-live="polite">
+              <img class="audit-visual is-active" data-audit-panel="reward" src="shanbei-word/assets/audit-reward-complex.png" alt="奖励机制复杂分析图" />
+              <img class="audit-visual" data-audit-panel="prize" src="shanbei-word/assets/audit-prize-appeal.png" alt="奖品吸引力不足分析图" />
+            </div>
+          </div>
+
+          <div class="audit-flow-block" aria-label="积分商城路径自查">
+            <h3 class="audit-group-title">积分兑换</h3>
+            <div class="audit-flow-labels" aria-hidden="true">
+              <span>积分商城入口</span>
+              <span>学习权益</span>
+              <span>测试权益</span>
+              <span>本周限量</span>
+              <span>精选商城</span>
+            </div>
+            <img class="audit-flow-main" src="shanbei-word/assets/audit-mall-flow-detail.png" alt="积分商城入口、学习权益、测试权益、本周限量、精选商城路径图" />
+            <div class="audit-flow-notes" aria-label="路径问题总结">
+              <span><b>1</b>名字不清晰直接</span>
+              <span><b>2</b>权益展示不清晰</span>
+              <span><b>3</b>紧迫感不足</span>
+              <span><b>4</b>分类认知成本高</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="audit-summary-section" aria-label="产品自查总结">
+          <div class="audit-summary-card audit-summary-card-entry">
+            <div class="audit-summary-badge">
+              <span>1</span>
+              <strong>签到路径与<br />入口问题</strong>
+            </div>
+            <ul class="audit-summary-points">
+              <li>入口曝光不足，用户难以发现签到入口</li>
+              <li>签到反馈弱，用户缺乏打卡成就感</li>
+              <li>积分价值感知弱，用户不知道积分的作用</li>
+              <li>阶梯奖励不突出，用户长期打卡动力不足</li>
+            </ul>
+          </div>
+
+          <div class="audit-summary-card audit-summary-card-value">
+            <ul class="audit-summary-points">
+              <li>漏签挽回机制缺失，用户断签后易流失</li>
+              <li>任务引导不清晰，用户参与率低</li>
+              <li>免费与付费权益差异模糊，用户付费意愿弱，用户长期打卡动力不足</li>
+            </ul>
+            <div class="audit-summary-badge">
+              <strong>激励与价值<br />感知问题</strong>
+              <span>2</span>
+            </div>
+          </div>
+
+          <div class="audit-summary-arrow" aria-hidden="true"></div>
+
+          <div class="audit-summary-result">
+            <div class="audit-summary-label">初步判断</div>
+            <div class="audit-summary-divider"></div>
+            <div class="audit-summary-copy">
+              <h3>识别弱、反馈弱、价值弱<br />激励链路不完整，影响留存与转化</h3>
+              <p>当前签到体系在入口发现、反馈激励、积分认知与付费权益设计上存在明显短板。</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="user-research-section" id="user-research" aria-label="用户调研">
+          <div class="section-heading">
+            <h2>用户调研</h2>
+            <p>基于不同使用阶段的用户状态，梳理签到积分机制中的认知、动机与长期留存差异。</p>
+          </div>
+
+          <div class="user-type-grid">
+            <img src="shanbei-word/assets/user-research-new.png" alt="新手用户：刚接触 APP，对签到和积分无感知" />
+            <img src="shanbei-word/assets/user-research-regular.png" alt="普通用户：有学习计划，积分使用零散" />
+            <img src="shanbei-word/assets/user-research-loyal.png" alt="忠实用户：关注积分权益与等级成长" />
+          </div>
+
+          <div class="feedback-analysis-block" aria-label="用户反馈分析">
+            <div class="section-heading feedback-analysis-heading">
+              <h2>用户反馈分析</h2>
+              <p>基于近三个月签到场景相关用户反馈，提炼出影响活跃与留存的核心问题重点验证签到流程、激励感知与连续打卡机制中的关键体验断点</p>
+            </div>
+
+            <div class="feedback-analysis-board" aria-label="用户反馈关键词">
+              <div class="feedback-search">
+                <span></span>
+                <strong>反馈收集渠道：平台用户私信、社群反馈、客服留言 | 样本容量：286</strong>
+              </div>
+
+              <div class="feedback-cloud">
+                <span class="feedback-pill p1">签到入口太深了</span>
+                <span class="feedback-pill highlight p2">签到入口藏太深，点半天找不到</span>
+                <span class="feedback-pill p3">找了半天签到入口</span>
+                <span class="feedback-pill p4">点好多次才能签到</span>
+                <span class="feedback-pill p5">入口太隐蔽了</span>
+                <span class="feedback-pill p6">打卡成功没提示</span>
+                <span class="feedback-pill highlight p7">签完没什么提示，完全没仪式感</span>
+                <span class="feedback-pill p8">签完没啥意思</span>
+                <span class="feedback-pill highlight p9">积分权益看不懂，兑换太麻烦</span>
+                <span class="feedback-pill p10">积分能换什么看不懂</span>
+                <span class="feedback-pill p11">兑换好麻烦</span>
+                <span class="feedback-pill p12">找不到想要兑换的奖品</span>
+                <span class="feedback-pill p13">积分兑换吸引力不足</span>
+                <span class="feedback-pill highlight p14">连续打卡没动力，断签就不想续了</span>
+                <span class="feedback-pill p15">漏签一次就不想继续了</span>
+                <span class="feedback-pill highlight p16">VIP 到底有啥用，根本不想充</span>
+                <span class="feedback-pill p17">不知道为啥要充vip</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="research-validation-block" aria-label="验证自查结论">
+            <div class="validation-title">
+              <span></span>
+              <h2>验证自查结论</h2>
+              <span></span>
+            </div>
+
+            <div class="validation-chevron" aria-hidden="true"></div>
+
+            <div class="validation-card">
+              <div class="validation-tags" aria-label="关键问题标签">
+                <span><i class="tag-stack"></i>入口隐蔽</span>
+                <span><i class="tag-chat"></i>反馈不足</span>
+                <span><i class="tag-gift"></i>权益不明</span>
+                <span><i class="tag-chart"></i>激励偏弱</span>
+                <span><i class="tag-alert"></i>断签易流失</span>
+              </div>
+
+              <div class="validation-divider"></div>
+
+              <p>「操作繁、反馈缺、权益淡」<br />「长效激励不足，用户留存流失严重」</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="design-goals-section" id="design-goals" aria-label="设计目标">
+          <div class="section-heading">
+            <h2>设计目标</h2>
+            <p>围绕签到吸引力、积分价值感知与付费探索路径，建立从行为驱动到价值转化的设计目标。</p>
+          </div>
+
+          <div class="goal-map" aria-label="设计目标关系图">
+            <article class="goal-card goal-card-left">
+              <div class="goal-label"><span>目标</span><b>1</b></div>
+              <h3>提升签到行为的<br />吸引力和仪式感</h3>
+              <p>引导每日签到行为转化</p>
+              <div class="goal-note goal-note-left">
+                <i></i>
+                <span>用户可能觉得“签个到而已，没什么意思”，容易遗忘或忽视</span>
+              </div>
+            </article>
+
+            <div class="goal-center">
+              <img src="shanbei-word/assets/Frame 702.png" alt="以体验驱动行为，以价值促进转化" />
+            </div>
+
+            <article class="goal-card goal-card-right">
+              <div class="goal-label"><span>目标</span><b>2</b></div>
+              <h3>强化积分资产<br />价值感知</h3>
+              <p>激励任务完成与积分消耗</p>
+              <div class="goal-note goal-note-right">
+                <i></i>
+                <span>用户不清楚积分怎么快速获得，也不知道积分能换什么真正有用的东西，导致积分体系沦为摆设</span>
+              </div>
+            </article>
+
+            <article class="goal-card goal-card-bottom">
+              <div class="goal-label"><span>目标</span><b>3</b></div>
+              <div>
+                <h3>通过权益设计，引导用户探索核心付费功能</h3>
+                <p>免费用户与付费服务之间存在认知和尝试壁垒，需要一座“桥梁”进行引导</p>
+              </div>
+              <div class="goal-vip">VIP</div>
+            </article>
+          </div>
+        </section>
+
+        <section class="design-solution-section" id="design-solution" aria-label="设计方案">
+          <div class="section-heading">
+            <h2>设计方案</h2>
+            <p>围绕签到入口、积分成长与权益探索，构建设计执行路径与核心视觉表达。</p>
+          </div>
+
+          <div class="design-execution-overview" id="design-target-1" aria-label="设计执行目标一">
+            <div class="execution-title-row">
+              <h3>设计执行</h3>
+              <strong>目标1｜提升吸引力与仪式感</strong>
+            </div>
+
+            <div class="execution-framework">
+              <div class="execution-frames" aria-label="原界面与改良界面对比">
+                <img class="execution-frame execution-frame-before" src="shanbei-word/assets/solution-framework-before.png" alt="原界面框架" />
+                <img class="execution-frame execution-frame-after" src="shanbei-word/assets/solution-framework-after.png" alt="改良界面框架" />
+              </div>
+
+              <img class="execution-arrow" src="shanbei-word/assets/solution-framework-arrow.png" alt="" />
+
+              <div class="execution-copy">
+                <h4>框架优化</h4>
+                <ul>
+                  <li>
+                    <strong>模块化分区更清晰，核心功能前置</strong>
+                    <span>顶部积分数据 + 超大立即签到主按钮，首屏第一眼锁定签到，核心行为优先级拉满，符合用户进入页面的首要诉求。</span>
+                  </li>
+                  <li>
+                    <strong>页面动线，引导逻辑</strong>
+                    <span>签到总资产 → 领取当日签到 → 抽奖 → 挑选任务，实现完整闭环，从上至下符合用户浏览型动线。</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="solution-showcase" aria-label="设计方案展示">
+            <article class="solution-panel solution-framework-panel">
+              <img class="solution-flow-arrow" src="shanbei-word/assets/solution-showcase/flow-arrow.png" alt="" />
+              <img class="solution-check-before" src="shanbei-word/assets/solution-showcase/daily-check-module.png" alt="今日已签状态下的七日打卡模块" />
+              <img class="solution-check-after" src="shanbei-word/assets/solution-showcase/daily-check-phone.png" alt="手机内的七日打卡奖励模块" />
+              <div class="solution-note solution-note-left">
+                <h3>每日签到模块优化</h3>
+                <ul>
+                  <li>
+                    <strong>视觉吸引</strong>
+                    <span>签到按钮由普通状态转为高亮完成图标，奖励由金币转为已完成图标，提醒用户已签到完成。</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="solution-panel solution-popup-panel">
+              <img class="solution-success-scene" src="shanbei-word/assets/solution-showcase/success-phone-scene.png" alt="签到成功弹窗场景" />
+              <img class="solution-success-phone" src="shanbei-word/assets/Group 2490.png" alt="签到成功弹窗" />
+              <img class="solution-gift" src="shanbei-word/assets/solution-showcase/gift-box.png" alt="" />
+              <div class="solution-note solution-note-right">
+                <h3>弹窗设计</h3>
+                <ul>
+                  <li>
+                    <strong>强反馈机制</strong>
+                    <span>点击签到按钮后，不仅有视觉变化，还应配合轻快的音效和弹窗反馈，签到成功弹窗采用放大、飘散等动效展示给予用户即时的成就感</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="solution-panel solution-progress-panel">
+              <div class="solution-note solution-note-left">
+                <h3>进度可视化</h3>
+                <ul>
+                  <li>采用“日历视图”清晰展示本月签到情况，用特殊样式高亮“今日可签”、“已签”和“漏签”，并用进度条或数字突出“连续签到X天”，制造目标感和轻度“损失厌恶”</li>
+                </ul>
+              </div>
+              <img class="solution-progress-icons" src="shanbei-word/assets/Group 2491.png" alt="今日可签、已签、漏签状态" />
+              <img class="solution-mascot" src="shanbei-word/assets/solution-showcase/mascot-coins.png" alt="" />
+              <img class="solution-calendar-card" src="shanbei-word/assets/solution-showcase/calendar-card.png" alt="签到日历卡片" />
+              <img class="solution-calendar-phone" src="shanbei-word/assets/solution-showcase/Group 2507.png" alt="签到日历页面" />
+            </article>
+
+            <article class="solution-panel solution-entry-panel">
+              <img class="solution-lottery-banner" src="shanbei-word/assets/solution-showcase/lottery-banner.png" alt="积分抽奖入口横幅" />
+              <div class="solution-note solution-note-center">
+                <h3>抽奖入口</h3>
+                <ul>
+                  <li>
+                    <strong>强反馈机制</strong>
+                    <span>设置抽奖奖励，用积分进行抽奖，抽取限定勋章，激励用户坚持。</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="solution-panel solution-reward-panel">
+              <img class="solution-tap-hand" src="shanbei-word/assets/solution-showcase/tap-hand.png" alt="" />
+              <img class="solution-lottery-phone-angle" src="shanbei-word/assets/solution-showcase/lottery-phone-angle.png" alt="积分扭蛋抽奖页面倾斜展示" />
+              <img class="solution-lottery-title" src="shanbei-word/assets/solution-showcase/lottery-title.png" alt="积分扭蛋抽奖" />
+              <div class="solution-note solution-note-right">
+                <h3>抽奖奖励</h3>
+                <ul>
+                  <li>
+                    <strong>强反馈机制</strong>
+                    <span>设置抽奖奖励，用积分进行抽奖，抽取限定勋章，激励用户坚持。</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="solution-panel solution-page-panel">
+              <img class="solution-bubbles" src="shanbei-word/assets/solution-showcase/bubble-stars.png" alt="" />
+              <div class="solution-page-images" aria-label="抽奖页面双方案">
+                <img src="shanbei-word/assets/solution-showcase/lottery-page-a.png" alt="抽奖页面设计方案一" />
+                <img src="shanbei-word/assets/solution-showcase/lottery-page-b.png" alt="抽奖页面设计方案二" />
+              </div>
+              <div class="solution-note solution-note-right">
+                <h3>抽奖页面设计</h3>
+                <ul>
+                  <li>
+                    <strong>强反馈机制</strong>
+                    <span>设置抽奖奖励，用积分进行抽奖，抽取限定勋章，激励用户坚持。</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="goal2-design-block" id="design-target-2" aria-label="目标2设计方案">
+            <section class="goal2-hero-panel">
+              <img src="shanbei-word/assets/goal2/image 234.png" alt="目标2：清晰任务路径与积分价值感" />
+            </section>
+
+            <div class="goal2-execution-title">
+              <h3>设计执行</h3>
+              <p>目标2｜清晰任务路径与积分价值感</p>
+            </div>
+
+            <article class="goal2-panel goal2-task-panel">
+              <img class="goal2-task-system" src="shanbei-word/assets/goal2/Group 2494.png" alt="任务体系优化设计" />
+              <div class="solution-note goal2-note goal2-task-note">
+                <h3>任务体系优化</h3>
+                <ul>
+                  <li>
+                    <strong>任务体系结构化</strong>
+                    <span>积分任务分级，明确分为“每日任务”、“成长任务”及“会员专属任务”，每个任务标注可获得分值和完成状态，让“赚积分”路径一目了然。</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="goal2-panel goal2-mall-panel">
+              <img class="goal2-tabs" src="shanbei-word/assets/goal2/Group 371.png" alt="积分商城分类导航" />
+              <img class="goal2-arrow" src="shanbei-word/assets/goal2/花瓣素材_常规科技风系列简约感蓝色渐变箭头元素_197411392 2.png" alt="" />
+              <img class="goal2-phone" src="shanbei-word/assets/goal2/Group 2497.png" alt="积分商城页面" />
+              <img class="goal2-tags" src="shanbei-word/assets/goal2/Group 373.png" alt="商城分类标签" />
+              <img class="goal2-gift" src="shanbei-word/assets/goal2/Group 2496.png" alt="" />
+              <img class="goal2-star" src="shanbei-word/assets/goal2/image 206.png" alt="" />
+              <div class="solution-note goal2-note goal2-mall-note">
+                <h3>积分商城优化</h3>
+                <ul>
+                  <li>
+                    <strong>商城积分兑换分层</strong>
+                    <span>积分商城中，分为热门推荐、会员福利、限时兑换、学习权益、积分抽奖五大板块，使用用户可以根据自身需要查找。</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="goal2-panel goal2-card-panel">
+              <img class="goal2-card-grid" src="shanbei-word/assets/goal2/Group 296.png" alt="兑换卡片优化" />
+              <img class="goal2-deco-line" src="shanbei-word/assets/goal2/Group 2498.png" alt="" />
+              <div class="solution-note goal2-note goal2-card-note">
+                <h3>兑换卡片优化</h3>
+                <ul>
+                  <li>
+                    <strong>标签优化</strong>
+                    <span>积分商城中，用卡片式设计展示商品，明确标价，对高价值或限时商品添加“热销”、“限时”等视觉标签，增加用户兑换兴趣。</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="goal2-panel goal2-limited-panel">
+              <div class="solution-note goal2-note goal2-limited-note">
+                <h3>兑换卡片优化</h3>
+                <ul>
+                  <li>
+                    <strong>限时兑换卡片</strong>
+                    <span>设计具有倒计时的限时兑换区，激励用户尽快进行兑换，流动现有积分。</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="goal2-countdown">距本场结束 02:45:12</div>
+              <img class="goal2-limited-cards" src="shanbei-word/assets/goal2/Group 2499.png" alt="限时兑换卡片" />
+            </article>
+          </div>
+
+          <div class="goal3-design-block" id="design-target-3" aria-label="目标3设计方案">
+            <section class="goal3-hero-panel">
+              <img src="shanbei-word/assets/goal3/image 235.png" alt="目标3：引导探索付费功能" />
+            </section>
+
+            <div class="goal2-execution-title goal3-execution-title">
+              <h3>设计执行</h3>
+              <p>目标3｜引导探索付费功能</p>
+            </div>
+
+            <article class="goal3-panel goal3-task-guide-panel">
+              <img class="goal3-task-board" src="shanbei-word/assets/goal3/Group 2500.png" alt="成长任务列表" />
+              <img class="goal3-task-arrow" src="shanbei-word/assets/goal3/Union.png" alt="" />
+              <img class="goal3-task-cards" src="shanbei-word/assets/goal3/Group 2501.png" alt="任务引导卡片" />
+              <div class="solution-note goal3-note goal3-task-note">
+                <h3>任务引导</h3>
+                <ul>
+                  <li>
+                    <strong>成长任务引入会员权益</strong>
+                    <span>在成长任务中设置体验付费功能的任务，即可获得积分，直接引导用户接触付费内容，体验其价值。</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="goal3-panel goal3-member-panel">
+              <img class="goal3-member-ip" src="shanbei-word/assets/goal3/image 221.png" alt="会员专属福利形象" />
+              <img class="goal3-member-card" src="shanbei-word/assets/goal3/Group 2505.png" alt="会员专属任务" />
+              <img class="goal3-member-deco" src="shanbei-word/assets/goal3/Group 2506.png" alt="" />
+              <div class="solution-note goal3-note goal3-member-note">
+                <h3>会员专属任务</h3>
+                <ul>
+                  <li>
+                    <strong>设置会员专属任务</strong>
+                    <span>设置会员专属任务，获取会员专属福利，如补签卡、额外积分等，直观感受会员权益和特权。</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="goal3-panel goal3-benefit-panel">
+              <img class="goal3-vip-card" src="shanbei-word/assets/goal3/Group 310.png" alt="7天VIP体验卡" />
+              <div class="solution-note goal3-note goal3-benefit-note">
+                <h3>权益挂钩</h3>
+                <ul>
+                  <li>
+                    <strong>VIP权益体验</strong>
+                    <span>积分商城中，将“7天VIP体验卡”“课程5折券”设置为需要一定积分兑换的热门商品，用户用努力攒下的积分兑换这些权益时，付费心理门槛会大幅降低。</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="goal3-panel goal3-entry-one-panel">
+              <img class="goal3-phone-base" src="shanbei-word/assets/goal3/Group 244 (1).png" alt="学习完成入口线框" />
+              <img class="goal3-entry-arrow-one" src="shanbei-word/assets/goal3/花瓣素材_常规科技风系列简约感蓝色渐变箭头元素_197411392 3.png" alt="" />
+              <img class="goal3-entry-banner" src="shanbei-word/assets/goal3/Group 303.png" alt="完成学习后引导解锁内容" />
+              <div class="solution-note goal3-note goal3-entry-one-note">
+                <h3>场景化入口1</h3>
+                <ul>
+                  <li>
+                    <strong>场景化引入</strong>
+                    <span>在用户完成一次高效学习后，通过底部卡片提示“恭喜完成今日学习”，给用户切入课程体验提醒，立即跳转全部内容，并提供一键跳转链接。</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="goal3-panel goal3-entry-two-panel">
+              <div class="solution-note goal3-note goal3-entry-two-note">
+                <h3>场景化入口2</h3>
+                <ul>
+                  <li>
+                    <strong>场景化引入</strong>
+                    <span>在用户完成一次高效学习后，通过底部弹窗提示“恭喜完成今日学习”，给用户切入课程体验，立即解锁全部内容，并提供一键跳转链接。</span>
+                  </li>
+                </ul>
+              </div>
+              <img class="goal3-entry-modal" src="shanbei-word/assets/goal3/image 218.png" alt="完成学习弹窗" />
+              <img class="goal3-phone-filled" src="shanbei-word/assets/goal3/Group 301.png" alt="底部付费入口页面" />
+              <img class="goal3-entry-arrow-two" src="shanbei-word/assets/goal3/huaban-194218730-t8aAwWVV 1 (1).png" alt="" />
+            </article>
+          </div>
+        </section>
+
+        <section class="ai-workflow-section" id="ai-workflow" aria-label="AI 工作流">
+          <div class="section-title">
+            <span>AI Workflow</span>
+            <h2>AI 工作流</h2>
+            <p>将生成式 AI 贯穿视觉探索、图标规范、IP 资产与徽章延展，提高方案迭代效率，并保证最终视觉与产品体验一致。</p>
+          </div>
+
+          <div class="ai-workflow-board">
+            <article class="ai-icon-design">
+              <div class="ai-block-title">
+                <h3>图标设计</h3>
+              </div>
+              <img class="ai-icon-system" src="shanbei-word/assets/ai-workflow/Group 2508.png" alt="图标规范与功能图标设计" />
+            </article>
+
+            <article class="ai-ip-design">
+              <div class="ai-block-title">
+                <h3>IP 优化设计</h3>
+                <p>围绕扇贝熊的学习陪伴感进行造型优化，用更柔和的材质、学习道具与积分元素强化亲和力。</p>
+              </div>
+              <img class="ai-ip-main" src="shanbei-word/assets/ai-workflow/Group 2509.png" alt="扇贝熊 IP 优化设计" />
+              <div class="ai-ip-screens">
+                <img src="shanbei-word/assets/ai-workflow/Group 2510.png" alt="签到、日历、单词复习界面延展" />
+              </div>
+            </article>
+
+            <article class="ai-star-badge">
+              <img class="ai-star-badge-image" src="shanbei-word/assets/ai-workflow/Group 2511.png" alt="单词之星徽章设计" />
+            </article>
+
+            <article class="ai-badge-showcase">
+              <img class="ai-badge-bg" src="shanbei-word/assets/ai-workflow/Frame 708.png" alt="" />
+              <div class="ai-badge-item ai-badge-purple">
+                <img class="ai-badge-medal" src="shanbei-word/assets/ai-workflow/Group 323.png" alt="拼写专家徽章" />
+                <img class="ai-badge-label" src="shanbei-word/assets/ai-workflow/Group 330.png" alt="拼写专家 拼出精彩，词汇更出色！" />
+              </div>
+              <div class="ai-badge-item ai-badge-blue">
+                <img class="ai-badge-label" src="shanbei-word/assets/ai-workflow/Group 329.png" alt="口语之星 自信开口，表达更出彩！" />
+                <img class="ai-badge-medal" src="shanbei-word/assets/ai-workflow/Group 322.png" alt="口语之星徽章" />
+              </div>
+              <div class="ai-badge-item ai-badge-gold">
+                <img class="ai-badge-medal" src="shanbei-word/assets/ai-workflow/Group 324.png" alt="阅读大师徽章" />
+                <img class="ai-badge-label" src="shanbei-word/assets/ai-workflow/Group 331.png" alt="阅读大师 沉浸书海，阅读无界！" />
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <a class="contact-float" href="mailto:hello@example.com" aria-label="联系我">
+      <span></span>
+      <em>联系我</em>
+    </a>
+    <script>
+      document.querySelectorAll("[data-audit-showcase]").forEach((showcase) => {
+        const tabs = [...showcase.querySelectorAll("[data-audit-target]")];
+        const panels = [...showcase.querySelectorAll("[data-audit-panel]")];
+
+        const activate = (target) => {
+          tabs.forEach((tab) => {
+            const active = tab.dataset.auditTarget === target;
+            tab.classList.toggle("is-active", active);
+            tab.setAttribute("aria-selected", String(active));
+          });
+          panels.forEach((panel) => {
+            panel.classList.toggle("is-active", panel.dataset.auditPanel === target);
+          });
+        };
+
+        tabs.forEach((tab) => {
+          tab.addEventListener("mouseenter", () => activate(tab.dataset.auditTarget));
+          tab.addEventListener("focus", () => activate(tab.dataset.auditTarget));
+        });
+      });
+
+      const executionAfter = document.querySelector(".execution-frame-after");
+      if (executionAfter) {
+        const activateExecutionAfter = () => executionAfter.classList.add("is-zoomed");
+
+        if ("IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  activateExecutionAfter();
+                  observer.disconnect();
+                }
+              });
+            },
+            { threshold: 0.45 }
+          );
+
+          observer.observe(executionAfter);
+        } else {
+          activateExecutionAfter();
+        }
+      }
+
+      const frameworkPanel = document.querySelector(".solution-framework-panel");
+      if (frameworkPanel) {
+        const activateFrameworkPanel = () => frameworkPanel.classList.add("is-sequence-visible");
+
+        if ("IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  activateFrameworkPanel();
+                  observer.disconnect();
+                }
+              });
+            },
+            { threshold: 0.35 }
+          );
+
+          observer.observe(frameworkPanel);
+        } else {
+          activateFrameworkPanel();
+        }
+      }
+
+      const popupPanel = document.querySelector(".solution-popup-panel");
+      if (popupPanel) {
+        const activatePopupPanel = () => popupPanel.classList.add("is-popup-visible");
+
+        if ("IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  activatePopupPanel();
+                  observer.disconnect();
+                }
+              });
+            },
+            { threshold: 0.38 }
+          );
+
+          observer.observe(popupPanel);
+        } else {
+          activatePopupPanel();
+        }
+      }
+
+      const progressPanel = document.querySelector(".solution-progress-panel");
+      if (progressPanel) {
+        const activateProgressPanel = () => progressPanel.classList.add("is-progress-visible");
+
+        if ("IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  activateProgressPanel();
+                  observer.disconnect();
+                }
+              });
+            },
+            { threshold: 0.32 }
+          );
+
+          observer.observe(progressPanel);
+        } else {
+          activateProgressPanel();
+        }
+      }
+
+      const entryPanel = document.querySelector(".solution-entry-panel");
+      if (entryPanel) {
+        const activateEntryPanel = () => entryPanel.classList.add("is-entry-visible");
+
+        if ("IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  activateEntryPanel();
+                  observer.disconnect();
+                }
+              });
+            },
+            { threshold: 0.38 }
+          );
+
+          observer.observe(entryPanel);
+        } else {
+          activateEntryPanel();
+        }
+      }
+
+      const memberPanel = document.querySelector(".goal3-member-panel");
+      if (memberPanel) {
+        const activateMemberPanel = () => memberPanel.classList.add("is-member-visible");
+
+        if ("IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  activateMemberPanel();
+                  observer.disconnect();
+                }
+              });
+            },
+            { threshold: 0.32 }
+          );
+
+          observer.observe(memberPanel);
+        } else {
+          activateMemberPanel();
+        }
+      }
+
+      const entryOnePanel = document.querySelector(".goal3-entry-one-panel");
+      if (entryOnePanel) {
+        const activateEntryOnePanel = () => entryOnePanel.classList.add("is-entry-one-visible");
+
+        if ("IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  activateEntryOnePanel();
+                  observer.disconnect();
+                }
+              });
+            },
+            { threshold: 0.32 }
+          );
+
+          observer.observe(entryOnePanel);
+        } else {
+          activateEntryOnePanel();
+        }
+      }
+
+      const entryTwoPanel = document.querySelector(".goal3-entry-two-panel");
+      if (entryTwoPanel) {
+        const activateEntryTwoPanel = () => entryTwoPanel.classList.add("is-entry-two-visible");
+
+        if ("IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  activateEntryTwoPanel();
+                  observer.disconnect();
+                }
+              });
+            },
+            { threshold: 0.32 }
+          );
+
+          observer.observe(entryTwoPanel);
+        } else {
+          activateEntryTwoPanel();
+        }
+      }
+
+      const aiBadgeItems = document.querySelectorAll(".ai-badge-item");
+      if (aiBadgeItems.length) {
+        const activateBadgeItem = (item) => item.classList.add("is-badge-visible");
+
+        if ("IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  activateBadgeItem(entry.target);
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.42 }
+          );
+
+          aiBadgeItems.forEach((item) => observer.observe(item));
+        } else {
+          aiBadgeItems.forEach(activateBadgeItem);
+        }
+      }
+
+      const countdown = document.querySelector(".goal2-countdown");
+      if (countdown) {
+        const match = countdown.textContent.match(/(\d{2}):(\d{2}):(\d{2})/);
+
+        if (match) {
+          const prefix = countdown.textContent.replace(match[0], "");
+          const initialSeconds =
+            Number(match[1]) * 3600 + Number(match[2]) * 60 + Number(match[3]);
+          let remainingSeconds = initialSeconds;
+
+          const renderCountdown = () => {
+            const hours = String(Math.floor(remainingSeconds / 3600)).padStart(2, "0");
+            const minutes = String(Math.floor((remainingSeconds % 3600) / 60)).padStart(2, "0");
+            const seconds = String(remainingSeconds % 60).padStart(2, "0");
+            countdown.textContent = `${prefix}${hours}:${minutes}:${seconds}`;
+            remainingSeconds = remainingSeconds <= 0 ? initialSeconds : remainingSeconds - 1;
+          };
+
+          renderCountdown();
+          window.setInterval(renderCountdown, 1000);
+        }
+      }
+    </script>
+  </body>
+</html>
